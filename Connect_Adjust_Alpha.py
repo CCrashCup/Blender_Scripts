@@ -12,9 +12,6 @@ import bpy
 if bpy.ops.object.mode_set.poll():
     bpy.ops.object.mode_set(mode='OBJECT')
 
-emit_power_old = 1.0
-emit_power_new = 0.2
-
 count = 0
 mat_list = []
 print("*****************************************************************************")
